@@ -1,0 +1,207 @@
+
+.resume-section {
+  padding: 90px 7%;
+  background: var(--footer-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.resume-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.section-eyebrow {
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 13px 0;
+}
+
+.section-heading h2 span {
+  color: var(--primary-color);
+}
+
+.section-heading p {
+  color: var(--muted-text);
+  line-height: 1.8;
+}
+
+.resume-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  width: fit-content;
+  margin: 0 auto 55px;
+  padding: 20px 35px;
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+}
+
+.resume-summary-icon,
+.credential-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  background: color-mix(in srgb, var(--primary-color) 10%, var(--bg-color));
+  border-radius: 12px;
+}
+
+.resume-summary-icon {
+  width: 52px;
+  height: 52px;
+}
+
+.resume-summary strong {
+  font-size: 25px;
+}
+
+.resume-summary p {
+  color: var(--muted-text);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.resume-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.resume-column > h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  margin-bottom: 22px;
+  color: var(--text-color);
+}
+
+.resume-column > h3 svg {
+  color: var(--primary-color);
+}
+
+.resume-card,
+.credential-card {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background 0.3s ease;
+}
+
+.resume-card:hover,
+.credential-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.resume-label {
+  display: inline-block;
+  color: var(--primary-color);
+  background: color-mix(in srgb, var(--primary-color) 10%, var(--bg-color));
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.resume-card h4,
+.credential-card h4 {
+  color: var(--text-color);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+
+.resume-card h5 {
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.resume-card p,
+.credential-card p {
+  color: var(--muted-text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.credential-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.credential-icon {
+  width: 45px;
+  height: 45px;
+}
+
+.resume-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 35px;
+  padding: 20px;
+  background: color-mix(in srgb, var(--primary-color) 10%, var(--bg-color));
+  color: var(--text-color);
+  border-radius: 12px;
+}
+
+.resume-note svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.resume-note p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-color);
+}
+
+@media (max-width: 750px) {
+  .resume-content {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-section {
+    padding: 65px 6%;
+  }
+
+  .resume-summary {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 450px) {
+  .resume-summary {
+    padding: 17px 22px;
+  }
+
+  .resume-card,
+  .credential-card {
+    padding: 19px;
+  }
+}

@@ -1,0 +1,156 @@
+
+.memberships-section {
+  padding: 95px 7%;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.memberships-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.membership-list {
+  max-width: 900px;
+  margin: 55px auto 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.membership-item {
+  display: grid;
+  grid-template-columns: 45px 85px minmax(0, 1fr) 55px;
+  align-items: center;
+  gap: 22px;
+  padding: 30px 18px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.25s ease, padding 0.25s ease;
+}
+
+.membership-item:hover {
+  background: var(--footer-bg);
+  padding-left: 24px;
+}
+
+.membership-number {
+  color: var(--muted-text);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.membership-abbreviation {
+  width: 72px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--primary-color) 9%, var(--bg-color));
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.membership-information {
+  min-width: 0;
+}
+
+.membership-information h3 {
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.membership-information p {
+  margin-top: 7px;
+  color: var(--muted-text);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.membership-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--primary-color);
+}
+
+.membership-icon svg:last-child {
+  opacity: 0.7;
+}
+
+.membership-footer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: 900px;
+  margin: 32px auto 0;
+  padding: 20px 22px;
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  background: var(--footer-bg);
+  color: var(--primary-color);
+}
+
+.membership-footer svg {
+  flex-shrink: 0;
+}
+
+.membership-footer p {
+  color: var(--muted-text);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .memberships-section {
+    padding: 70px 6%;
+  }
+
+  .membership-list {
+    margin-top: 38px;
+  }
+
+  .membership-item {
+    grid-template-columns: 25px 58px minmax(0, 1fr);
+    gap: 12px;
+    padding: 23px 5px;
+  }
+
+  .membership-item:hover {
+    padding-left: 9px;
+  }
+
+  .membership-abbreviation {
+    width: 55px;
+    height: 52px;
+    font-size: 15px;
+  }
+
+  .membership-information h3 {
+    font-size: 13px;
+  }
+
+  .membership-information p {
+    font-size: 11px;
+  }
+
+  .membership-icon {
+    display: none;
+  }
+
+  .membership-footer {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .membership-item {
+    transition: none;
+  }
+}

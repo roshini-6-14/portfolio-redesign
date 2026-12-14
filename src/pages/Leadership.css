@@ -1,0 +1,140 @@
+
+.leadership-section {
+  padding: 100px 7%;
+  background: var(--footer-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.leadership-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.leadership-timeline {
+  max-width: 800px;
+  margin: 60px auto 0;
+  position: relative;
+}
+
+.leadership-timeline::before {
+  content: "";
+  position: absolute;
+  left: 27px;
+  top: 26px;
+  bottom: 26px;
+  width: 1px;
+  background: var(--border-color);
+}
+
+.leadership-item {
+  position: relative;
+  display: flex;
+  gap: 30px;
+  padding-bottom: 42px;
+}
+
+.leadership-item:last-child {
+  padding-bottom: 0;
+}
+
+.leadership-marker {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  background: var(--card-bg);
+  color: var(--primary-color);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.leadership-item:hover .leadership-marker {
+  border-color: var(--primary-color);
+  transform: scale(1.05);
+}
+
+.leadership-detail {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 0 25px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.leadership-item:last-child .leadership-detail {
+  border-bottom: none;
+}
+
+.leadership-detail > span {
+  color: var(--primary-color);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  line-height: 1.8;
+}
+
+.leadership-detail h3 {
+  margin: 12px 0 10px;
+  color: var(--text-color);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.leadership-detail p {
+  max-width: 650px;
+  color: var(--muted-text);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@media (max-width: 700px) {
+  .leadership-section {
+    padding: 70px 6%;
+  }
+
+  .leadership-timeline {
+    margin-top: 42px;
+  }
+
+  .leadership-item {
+    gap: 18px;
+    padding-bottom: 30px;
+  }
+
+  .leadership-marker {
+    width: 46px;
+    height: 46px;
+  }
+
+  .leadership-marker svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .leadership-timeline::before {
+    left: 22px;
+  }
+
+  .leadership-detail {
+    padding-bottom: 22px;
+  }
+
+  .leadership-detail h3 {
+    font-size: 19px;
+  }
+
+  .leadership-detail p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leadership-marker {
+    transition: none;
+  }
+}

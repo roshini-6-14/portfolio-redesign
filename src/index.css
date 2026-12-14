@@ -1,0 +1,72 @@
+
+:root {
+  font-family: "Inter", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+}
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-color: #ffffff;
+  --header-bg: #ffffff;
+  --footer-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #172554;
+  --muted-text: #64748b;
+  --border-color: #e2e8f0;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-color: #111827;
+  --header-bg: #1f2937;
+  --footer-bg: #1f2937;
+  --card-bg: #1f2937;
+  --text-color: #f1f5f9;
+  --muted-text: #cbd5e1;
+  --border-color: #374151;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Inter", Arial, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #172554;
+}

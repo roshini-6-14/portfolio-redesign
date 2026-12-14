@@ -1,0 +1,104 @@
+
+.testimonials-section {
+  padding: 100px 7%;
+  background: var(--footer-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.testimonials-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.testimonial-placeholder {
+  max-width: 760px;
+  margin: 55px auto 0;
+  padding: 58px 40px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--card-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.testimonial-icon {
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 25px;
+  background: color-mix(in srgb, var(--primary-color) 9%, var(--bg-color));
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+}
+
+.testimonial-placeholder .testimonial-label {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.testimonial-placeholder h3 {
+  margin: 16px 0;
+  color: var(--text-color);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(21px, 3vw, 27px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.testimonial-placeholder p {
+  max-width: 540px;
+  margin: 0 auto;
+  color: var(--muted-text);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.testimonial-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+  color: var(--muted-text);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.testimonial-note svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+@media (max-width: 600px) {
+  .testimonials-section {
+    padding: 70px 6%;
+  }
+
+  .testimonial-placeholder {
+    margin-top: 38px;
+    padding: 42px 22px;
+  }
+
+  .testimonial-placeholder h3 {
+    font-size: 21px;
+  }
+
+  .testimonial-placeholder p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-placeholder {
+    transition: none;
+  }
+}
